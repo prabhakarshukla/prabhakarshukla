@@ -34,7 +34,7 @@
 
 ## About Me
 
-I'm **Prabhakar Shukla**, a **B.Tech CSE (AI & ML)** student at **SRM University AP** who likes turning ideas into working full-stack and AI-powered web applications.
+I'm **Prabhakar Shukla**, a **B.Tech CSE (AI & ML)** student , who likes turning ideas into working full-stack and AI-powered web applications.
 
 - Focusing on **Full-Stack Development**, **AI/ML**, and strong **CS fundamentals** (DSA & system design basics).
 - I learn by building and shipping practical projects rather than stopping at tutorials.
