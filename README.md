@@ -61,10 +61,14 @@ I'm **Prabhakar Shukla**, a **B.Tech CSE (AI & ML)** student at **SRM University
 
 **Stack:** `Next.js 16` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Framer Motion` · `Supabase` · `PostgreSQL`
 
-- **41 interactive visualizers across 12 categories** — Arrays, Linked Lists, Stack, Queue, Trees, Graph Algorithms, Searching, Sorting, Greedy, Dynamic Programming, Backtracking, and String Matching.
-- **Step-by-step learning UI** with playback controls, synchronized pseudocode active-line highlighting, dynamic step explanations, custom/random inputs, and collapsible Beginner's Guides.
-- **Two-Clip Voice Mentor** featuring 82 pre-generated offline **Mithi v2 Flash** (`anirban`) MP3 explanations with a real-time moving script highlighter and fallback audio chain (zero Python at runtime).
-- **Optional Auth & Progress Tracking** using Supabase SSR (email/password & GitHub OAuth) and Row Level Security on PostgreSQL for a protected `/my-progress` dashboard.
+| Feature | Description |
+| --- | --- |
+| **41 Visualizers (12 Categories)** | Arrays, Linked Lists, Stack, Queue, Trees, Graph Algorithms, Searching, Sorting, Greedy, Dynamic Programming, Backtracking, and String Matching |
+| **Step-by-Step Playback** | Play, pause, resume, reset, step forward/backward, and adjustable animation speed |
+| **Synchronized Learning UI** | Pseudocode with active-line highlighting, dynamic step explanations, and collapsible Beginner's Guides |
+| **Two-Clip Voice Mentor** | 82 pre-generated offline Mithi v2 Flash (`anirban`) MP3 clips with a moving script highlighter and fallback audio chain (zero Python at runtime) |
+| **Custom & Random Inputs** | Interactive graphs, arrays, trees, and puzzle boards with input validation |
+| **Optional Auth & Progress Tracker** | Supabase SSR auth (email/password & GitHub OAuth) with PostgreSQL RLS and a protected `/my-progress` dashboard |
 
 *Planned (not yet implemented): an integrated in-browser coding practice platform for C++, Java, and Python.*
 
@@ -88,10 +92,17 @@ I'm **Prabhakar Shukla**, a **B.Tech CSE (AI & ML)** student at **SRM University
 
 **Stack:** `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Supabase` · `PostgreSQL` · `Google Gemini API` · `Resend` · `PostHog`
 
-- **Study Planner & Notes:** Full CRUD task planner with priorities, due reminders, daily streaks, 7-day progress chart, plus TipTap rich-text notes with drawing/annotation, PDF export, and shareable links.
-- **AI Learning Tools:** Doubt solver, notes generator, flashcards with Spaced Repetition (SRS), quiz generator/analytics, mind-map generator, and 7-day study timetable recommendations powered by Google Gemini with graceful degradation and fallback handling.
-- **Collaborative Study Rooms & Timetables:** Real-time rooms with chat, shared focus timer, shared notes pad, and AI-assisted weekly timetable parsing synced with Supabase.
-- **Auth, Analytics & Email:** Supabase Auth & RLS policies, PostHog analytics/error monitoring, and Resend contact-form email delivery.
+| Feature | Description |
+| --- | --- |
+| **Study Planner & Streaks** | Full CRUD tasks with priority levels, due reminders, daily streak tracking, and a 7-day weekly progress graph |
+| **Notes & PDF Export** | TipTap rich-text editor with drawing/annotation support, PDF export, and shareable note links |
+| **AI Learning Tools** | Doubt solver, notes generator, mind-map generator, and smart study recommendations powered by Google Gemini with graceful fallback handling |
+| **Flashcards & Quizzes** | AI-powered flashcards with Spaced Repetition (SRS), quiz generation, and quiz analytics |
+| **7-Day Timetable Recommender** | Combines rule-based priority logic with AI to generate personalized study schedules, with retry and fallback model support |
+| **Collaborative Study Rooms** | Real-time rooms joinable via room ID with chat, shared focus timer, shared notes pad, and active member directory |
+| **Weekly Class Timetable** | Grid/list views with an AI schedule parser, synced to Supabase with local storage fallback |
+| **Productivity & Mood Tracker** | Session logging, subject-wise focus tracking, and daily mood check-ins with wellness break suggestions |
+| **Auth, Analytics & Email** | Supabase Auth & RLS policies, PostHog product analytics/error monitoring, and Resend contact-form email delivery |
 
 *Planned future ideas listed in the project repo: heatmap calendar, deeper productivity/mood analytics, and mobile app version.*
 
@@ -109,9 +120,25 @@ I'm **Prabhakar Shukla**, a **B.Tech CSE (AI & ML)** student at **SRM University
 
 ## Additional Projects
 
-| Project | Description | Stack | Link |
-| --- | --- | --- | --- |
-| **Photography Portfolio** | Minimal, responsive personal photography gallery showcasing 15 shots with location & story captions, click-to-preview modal animations, and watermark overlay. | `Next.js` · `TypeScript` · `Tailwind CSS` · `Framer Motion` | [Repository](https://github.com/prabhakarshukla/photography-portfolio) |
+### Photography Portfolio
+
+> A minimal, responsive personal photography gallery focused on visual storytelling and smooth transitions.
+
+**Stack:** `Next.js` · `TypeScript` · `Tailwind CSS` · `Framer Motion`
+
+| Feature | Description |
+| --- | --- |
+| **Responsive Gallery** | Showcases 15 personal photographs across mobile and desktop screens |
+| **Location & Story Context** | Displays location labels and short stories behind each photograph |
+| **Animated Modal Preview** | Click-to-view full-screen image preview powered by Framer Motion transitions |
+| **Watermark Overlay** | Subtle overlay inside the preview modal for basic image attribution |
+| **Editorial Typography** | Minimal dark aesthetic (`#222022`) paired with Cinzel & Inter Google Fonts |
+
+<p>
+  <a href="https://github.com/prabhakarshukla/photography-portfolio">
+    <img src="https://img.shields.io/badge/Repository-photography--portfolio-5CE1E6?style=flat-square&logo=github&logoColor=5CE1E6&labelColor=0D1117" alt="Photography Portfolio Repo" />
+  </a>
+</p>
 
 ---
 
